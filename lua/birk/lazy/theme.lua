@@ -1,0 +1,1 @@
+/home/birk/.config/omarchy/current/theme/neovim.lua
