@@ -1,11 +1,23 @@
 return {
   -- Load all theme plugins but don't apply them
   -- This ensures all colorschemes are available for hot-reloading
-{
-  "ribru17/bamboo.nvim",
-  lazy = true,
-  priority = 1000,
-},
+  {
+    "ribru17/bamboo.nvim",
+    lazy = false,
+    priority = 1000,
+    config = function ()
+        require('bamboo').setup {
+            transparent = true,
+            code_style = {
+                comments = { italic = false },
+                conditionals = { italic = false },
+                namespaces = { italic = true },
+                parameters = { italic = true },
+            }
+        }
+        require('bamboo').load()
+    end,
+  },
   {
     "catppuccin/nvim",
     name = "catppuccin",
