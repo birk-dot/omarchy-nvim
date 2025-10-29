@@ -1,1 +1,12 @@
-/home/birk/.config/omarchy/current/theme/neovim.lua
+return {
+  {
+    "ribru17/bamboo.nvim",
+    priority = 1000,
+  },
+  {
+    "LazyVim/LazyVim",
+    opts = {
+      colorscheme = "bamboo",
+    },
+  },
+}
